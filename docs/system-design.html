@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>System design diagrams | Vishak S</title>
+<meta name="description" content="Interactive reference diagrams: request flow, payment webhooks, task queues, scaling, caching and protocols.">
+<link rel="canonical" href="https://vyshak1736.github.io/portfolio/system-design.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="System design diagrams | Vishak S">
+<meta property="og:description" content="Interactive reference diagrams: request flow, payment webhooks, task queues, scaling, caching and protocols.">
+<meta property="og:url" content="https://vyshak1736.github.io/portfolio/system-design.html">
+<meta property="og:image" content="https://vyshak1736.github.io/portfolio/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/system-design.css">
+<script src="assets/portfolio-icons.js" defer></script>
+<script src="assets/system-design.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><a class="name" href="index.html">Vishak S</a>
+<nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#experience">Experience</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a></nav>
+<button class="theme" type="button">Light theme</button></header>
+<main id="main" class="wrap system-page">
+<div class="case-head"><h1>System design diagrams</h1><p>Reference designs for request flow, payments, task queues, scaling, caching and protocols. They show patterns, not any one project’s live setup.</p></div>
+<div id="portfolio-system">
+
+<div class="tabs" role="tablist" aria-label="System architecture topics">
+<button type="button" class="tab " role="tab" aria-selected="true" aria-controls="ps-board" id="ps-main" data-key="main"><span class="tab-top"><i data-lucide="layers" aria-hidden="true"></i><span class="tag">MAIN-STACK</span></span><strong>Main Stack Architecture</strong><small>End-to-End Request Flow</small></button>
+<button type="button" class="tab " role="tab" aria-selected="false" aria-controls="ps-board" id="ps-payment" data-key="payment"><span class="tab-top"><i data-lucide="credit-card" aria-hidden="true"></i><span class="tag">WEBHOOKS</span></span><strong>Razorpay Webhooks</strong><small>Payment Processing</small></button>
+<button type="button" class="tab " role="tab" aria-selected="false" aria-controls="ps-board" id="ps-queue" data-key="queue"><span class="tab-top"><i data-lucide="cpu" aria-hidden="true"></i><span class="tag">CELERY</span></span><strong>Event-Driven Task Queue</strong><small>Celery + Redis Queue</small></button>
+<button type="button" class="tab " role="tab" aria-selected="false" aria-controls="ps-board" id="ps-scaling" data-key="scaling"><span class="tab-top"><i data-lucide="zap" aria-hidden="true"></i><span class="tag">SCALING</span></span><strong>Scalability Strategy</strong><small>Auto-Scaling & Load Balancing</small></button>
+<button type="button" class="tab " role="tab" aria-selected="false" aria-controls="ps-board" id="ps-performance" data-key="performance"><span class="tab-top"><i data-lucide="activity" aria-hidden="true"></i><span class="tag">OPTIMIZATION</span></span><strong>Performance & Optimization</strong><small>Caching, Queries & Background Work</small></button>
+<button type="button" class="tab " role="tab" aria-selected="false" aria-controls="ps-board" id="ps-protocols" data-key="protocols"><span class="tab-top"><i data-lucide="shield-check" aria-hidden="true"></i><span class="tag">PROTOCOLS</span></span><strong>Protocols & Communication</strong><small>gRPC, WebSockets & REST</small></button>
+</div>
+<div class="section-heading"><div><div class="section-eyebrow">INTERACTIVE ARCHITECTURE</div><h2 id="ps-heading">Main Stack Architecture</h2><p id="ps-description">Follow a request from the client through services and storage.</p></div><span class="reference-badge">Reference design</span></div>
+<div class="board" id="ps-board" role="tabpanel" aria-labelledby="ps-main"><svg class="wires" aria-hidden="true"><g class="lines"></g></svg><div class="nodes"></div></div>
+<details class="connection-details"><summary>View connections <span id="ps-connection-count"></span></summary><ol id="ps-connections"></ol></details>
+<div class="footer"><span>Animated simulation · Illustrative architecture</span><button class="pause " type="button" aria-pressed="true">Pause flow</button></div>
+
+</div>
+</main>
+<footer class="foot"><div class="wrap"><span>© 2026 Vishak S, Bengaluru</span><span>Built as static HTML, CSS and JavaScript</span></div></footer>
+</body>
+</html>
